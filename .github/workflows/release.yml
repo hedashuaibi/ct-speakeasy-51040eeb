@@ -32,12 +32,12 @@ jobs:
                   chcp 65001 #set code page to utf-8
                   echo ("GOPRIVATE=github.com/speakeasy-api") >> $env:GITHUB_ENV
             - name: Checkout repository
-              uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+              uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
               with:
                   fetch-depth: 0
             - name: Conventional Commits
               id: changelog
-              uses: TriPSs/conventional-changelog-action@91be4f3188da74fe85de9caffcebc80b26d43b5b # v6.3.0
+              uses: TriPSs/conventional-changelog-action@952b14bbc4be87e8458a6ac5926fc655608b1b19 # v6.3.1
               with:
                   github-token: ${{ secrets.github_token }}
                   skip-commit: "true"
@@ -86,7 +86,7 @@ jobs:
             IMAGE_NAME: speakeasy-api/speakeasy
         steps:
             - name: Checkout repository
-              uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+              uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
               with:
                   fetch-depth: 0
             - name: Download dist artifacts
